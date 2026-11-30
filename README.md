@@ -61,7 +61,9 @@ Global tools first, then AU/NZ.
 
 Each tool also charges `apify-actor-start` at $0.00005 per run start. Failed or rejected inputs are free as described on each Actor's Store page. Each tool's input schema is described for LLMs: required fields, formats and an example input. Results come back as JSON dataset items (use `get-dataset-items` with the run's `datasetId`).
 
-## When to use which
+## Use this when...
+
+Pick the tool that matches the job. Each line is a plain-language trigger, the tool name, and the pay-per-event price.
 
 - Have a PDF/DOCX link and need its text? **PDF & DOCX to Markdown** ($0.003/page).
 - Need to see or archive a web page? **Website Screenshot & URL to PDF** ($0.01/file).
@@ -91,7 +93,7 @@ Each tool also charges `apify-actor-start` at $0.00005 per run start. Failed or 
 
 Pricing is pay-per-event on Apify; you only pay for results. Source of the hosted server: https://github.com/apify/apify-mcp-server.
 
-Listings: [Apify Store](https://apify.com/geeky_goth_gamer) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.christurtleday-hue) · [Glama](https://glama.ai/mcp/connectors/io.github.christurtleday-hue/au-agent-tools) · [mcptry](https://mcptry.com/servers/io.github.christurtleday-hue/au-agent-tools)
+Listings: [llms.txt](./llms.txt) · [llms-full.txt](./llms-full.txt) · [Apify Store](https://apify.com/geeky_goth_gamer) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.christurtleday-hue) · [Glama](https://glama.ai/mcp/connectors/io.github.christurtleday-hue/au-agent-tools) · [mcptry](https://mcptry.com/servers/io.github.christurtleday-hue/au-agent-tools)
 
 ## License
 
