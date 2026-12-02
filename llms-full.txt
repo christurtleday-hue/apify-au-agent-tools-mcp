@@ -1,6 +1,6 @@
 # Agent Tools (MCP) — full catalogue
 
-> 30 pay-per-use tools for AI agents on the Apify Store (`geeky_goth_gamer`) and in the official MCP Registry as `io.github.christurtleday-hue/global-agent-tools` v1.0.1. You pay per result, plus a $0.00005 start fee. A free Apify account includes $5 of monthly credit. Failed or rejected inputs are free as described on each Actor's Store page.
+> 30 pay-per-use tools for AI agents on the Apify Store (`geeky_goth_gamer`) and in the official MCP Registry as `io.github.christurtleday-hue/global-agent-tools` v1.0.2. You pay per result, plus a $0.00005 start fee. A free Apify account includes $5 of monthly credit. Failed or rejected inputs are free as described on each Actor's Store page.
 
 Base URL: https://raw.githubusercontent.com/christurtleday-hue/apify-au-agent-tools-mcp/main/
 

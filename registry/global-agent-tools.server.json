@@ -3,7 +3,7 @@
   "name": "io.github.christurtleday-hue/global-agent-tools",
   "title": "Global Agent Tools: documents, data, verification, holidays and addresses",
   "description": "Docs, screenshots, phones, evidence, verify, query, diffs, invoices, holidays, addresses.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "repository": {
     "url": "https://github.com/christurtleday-hue/apify-au-agent-tools-mcp",
     "source": "github"
