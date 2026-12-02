@@ -1,6 +1,6 @@
 # Agent Tools (MCP): documents, screenshots, data, verification, holidays, addresses and AU/NZ utilities
 
-[![Glama](https://glama.ai/mcp/connectors/io.github.christurtleday-hue/au-agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.christurtleday-hue/au-agent-tools)
+[![Glama](https://glama.ai/mcp/connectors/io.github.christurtleday-hue/global-agent-tools/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.christurtleday-hue/global-agent-tools)
 [![mcptry](https://mcptry.com/badge/io.github.christurtleday-hue/au-agent-tools)](https://mcptry.com/servers/io.github.christurtleday-hue/au-agent-tools)
 
 35 pay-per-use tools for AI agents, served through the hosted Apify MCP server. Global document, data and verification tools come first; Australian and New Zealand utilities follow. No install: add one URL to your MCP client.
@@ -121,7 +121,7 @@ Pick the tool that matches the job. Each line is a plain-language trigger, the t
 
 Pricing is pay-per-event on Apify; you only pay for results. Source of the hosted server: https://github.com/apify/apify-mcp-server.
 
-Listings: [llms.txt](./llms.txt) · [llms-full.txt](./llms-full.txt) · [Apify Store](https://apify.com/geeky_goth_gamer) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.christurtleday-hue) · [Glama](https://glama.ai/mcp/connectors/io.github.christurtleday-hue/au-agent-tools) · [mcptry](https://mcptry.com/servers/io.github.christurtleday-hue/au-agent-tools)
+Listings: [llms.txt](./llms.txt) · [llms-full.txt](./llms-full.txt) · [Apify Store](https://apify.com/geeky_goth_gamer) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.christurtleday-hue) · [Glama](https://glama.ai/mcp/connectors/io.github.christurtleday-hue/global-agent-tools) · [mcptry](https://mcptry.com/servers/io.github.christurtleday-hue/au-agent-tools)
 
 ## License
 
